@@ -1,0 +1,1 @@
+in lab 6, we made different patterns using nested loops
