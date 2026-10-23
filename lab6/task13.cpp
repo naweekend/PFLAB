@@ -3,6 +3,7 @@ using namespace std;
 
 int main()
 {
+  short count = 1;
   for (short rows = 1; rows <= 5; rows++)
   {
     for (short columns = 1; columns <= 5; columns++)
@@ -11,7 +12,8 @@ int main()
       {
         cout << " ";
       }
-      cout << columns * rows << " ";
+      cout << count << " ";
+      count++;
     }
     cout << endl;
   }
