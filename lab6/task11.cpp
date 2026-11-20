@@ -1,3 +1,5 @@
+// NOTE: I COULD NOT BUILD THE LOGIC FOR THE STAR IN TIME, AND COULDN'T FIND ANY RESOURCES ONLINE EITHER
+
 #include <iostream>
 using namespace std;
 
